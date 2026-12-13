@@ -43,3 +43,7 @@ In `EDA.ipynb`, we benchmark classification models only — Logistic Regression 
 - **Domain:** Exoplanet transit astrophysics and TESS mission vetting.
 
 This project pairs reproducible notebook-first training in `EDA.ipynb` with an interactive vetting dashboard in `app.py`.
+
+## Live App
+
+Explore the deployed interactive dashboard on Streamlit Community Cloud: https://9qhmlgeshdyjghgakrgart.streamlit.app/
